@@ -1,0 +1,1 @@
+Vertical ruler picker for Xamarin.IOS Native to pick currency value or anything similar 
